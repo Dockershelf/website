@@ -27,9 +27,7 @@ Post-bump hooks: `.bumpversion.cfg` → `[rosey-maintainer]`.
 ## PR CI (pointers)
 
 - **Pull Request** — `.github/workflows/pr.yml` on PRs to `develop`.
-- **Auto-merge** — `pr-auto-merge.yml` after that workflow is green; head
-  `feature/**` or `dependabot/**` only. `rosey-lfg-quality` / `rosey-pr` do not merge or fix CI.
-- **Cursor CI fixes** — **rosey-maintainer-tools** `docs/cursor-pr-ci-automation.md`.
+- **Winston PR maintenance** — approves eligible PRs and arms GitHub auto-merge after **Pull Request** succeeds. A repair push retriggers CI as `pull_request` `synchronize`. A new repo follows the "For a new repo" steps in **maintainer-tools** `docs/winston-pr-maintenance.md`. `rosey-lfg-quality` / `rosey-pr` do not merge or fix CI.
 
 ## Before `make release-*`
 
